@@ -40,6 +40,12 @@ library(ggrain)
 
 h1Data <- read.csv("Data/h1_processed.csv")
 
+###JK: Your CSV already contains gender labels, so use those labels when creating the factor. ###
+# Using levels = c(0, 1, 2, 3) turns all gender responses into NA.
+# Replace the factor assignment below with:
+# h1Data$Sex <- factor(h1Data$Sex, levels = c("Men", "Women", "Non-binary", "Prefer not to say"))
+###  End of comment ###
+
 h1Data$Sex <- factor(
   h1Data$Sex,
   levels = c(0, 1, 2, 3),
@@ -75,6 +81,12 @@ H1: Gender will have an effect on the perception of constraints of leaving a rel
 
 ```{r}
 #| label: h1-descriptives
+
+###JK: Please update the H1 description and figure reference. ###
+# Sex measures gender identity, so replace the sex-at-birth wording with gender identity.
+# Replace @fig-relmob with @fig-h1-raincloud to match your graph's label.
+###  End of comment ###
+
 
 # Count respondents in each group.
 table(h1Data$Sex)
