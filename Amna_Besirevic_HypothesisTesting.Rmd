@@ -10,8 +10,9 @@ editor_options:
 ```{r load}
 # Open the project's .Rproj file before running chunks.
 
-h1Data <- read.csv("Data/h1_complete.csv")
-h2Data <- read.csv("Data/h2_complete.csv")
+###JK: I updated the CSV filenames to match the processed files in your repository. ###
+h1Data <- read.csv("Data/h1_processed.csv")
+h2Data <- read.csv("Data/h2_processed.csv")
 
 # Convert Sex into a categorical variable.
 h1Data$Sex <- factor(
